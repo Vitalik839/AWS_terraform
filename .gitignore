@@ -1,0 +1,11 @@
+.terraform/
+
+# вони у нас в S3, але про всяк випадок
+*.tfstate
+*.tfstate.*
+
+crash.log
+terraform.tfvars
+
+*.pem
+.aws_credentials
